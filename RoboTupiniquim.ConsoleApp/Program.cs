@@ -6,6 +6,7 @@ class Program
 {
     static void Main(string[] args)
     {   
+        Console.Clear();
         Console.WriteLine("------------------");
         Console.WriteLine("Robô Tupiniquim");
         Console.WriteLine("------------------");
@@ -16,7 +17,7 @@ class Program
 
         int x = int.Parse(partes[0]);
         int y = int.Parse(partes[1]);
-        string direcao = partes[2];
+        string direcao = partes[2].ToUpper();
 
         Console.WriteLine(x);
         Console.WriteLine(y);
